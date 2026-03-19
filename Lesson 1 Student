@@ -1,0 +1,12 @@
+print("Welcome to Python School!")
+print("--------------------------")
+print("Printing is how we see what the computer is thinking.")
+print("We can print words in quotes.")
+print("And we can print math results without quotes:")
+print(10 + 10 + 10)
+print("Even shapes!")
+print("  O  ")
+print(" /|\ ")
+print(" / \ ")
+
+#Activity: Create a "Mini-Poster" about yourself. Use 5 print statements to show your name, age, favorite animal, and a small drawing of a house.
